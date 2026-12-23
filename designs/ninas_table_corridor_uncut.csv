@@ -1,0 +1,13 @@
+applies_to,removal_pct,role,pair
+all,40,,
+zone: corridor,0,reserve,
+e5,0,control,No BC
+d3,80,harvest,No BC
+w1,0,control,Low BC
+d2,80,harvest,Low BC
+w2,0,control,Mid BC
+w4,80,harvest,Mid BC
+w3,60,alternate,Mid BC
+PB headwaters,0,control,High BC
+e4,80,harvest,High BC
+d1,60,alternate,High BC

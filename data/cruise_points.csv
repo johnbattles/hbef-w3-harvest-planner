@@ -1,0 +1,64 @@
+"point","stand_name","opclass","band","elev_m","easting","northing"
+102,"WS Zero","Inoperable","low",447.1,281440.6,4870037.4
+103,"WS Zero","Open","low",473.8,281539.6,4870037.4
+104,"WS Zero","Open","low",463.4,281440.6,4870136.4
+105,"WS Zero","Inoperable","low",491.7,281539.6,4870136.4
+106,"WS Zero","Inoperable","low",522.4,281638.6,4870136.4
+107,"WS Zero","Individual tree or open","low",493.7,281341.6,4870235.4
+108,"WS Zero","Inoperable","low",480.2,281440.6,4870235.4
+109,"WS Zero","Individual tree or open","low",500.7,281539.6,4870235.4
+110,"WS Zero","Open","low",529,281638.6,4870235.4
+111,"WS Zero","Open","low",560.1,281737.6,4870235.4
+112,"WS Zero","Individual tree or open","low",507.6,281341.7,4870334.3
+113,"WS Zero","Open","low",509.8,281539.7,4870334.3
+114,"WS Zero","Individual tree or open","low",537.5,281638.7,4870334.3
+115,"WS Zero","Individual tree or open","low",558.1,281737.7,4870334.3
+116,"WS Zero","Individual tree or open","middle",584.3,281836.7,4870334.3
+117,"WS Zero","Open","middle",607.8,281935.7,4870334.3
+118,"WS Zero","Inoperable","middle",620.5,281973.7,4870334.3
+119,"WS Zero","Open","low",528.3,281341.7,4870433.3
+120,"WS Zero","Individual tree or open","low",528.2,281600.7,4870433.3
+121,"WS Zero","Individual tree or open","low",538.2,281638.7,4870433.3
+122,"WS Zero","Open","middle",561.6,281737.7,4870433.3
+123,"WS Zero","Individual tree or open","middle",590.9,281836.7,4870433.3
+124,"WS Zero","Individual tree or open","middle",610.8,281935.7,4870433.3
+301,"WS3","Open","low",534.7,281539.7,4870510.8
+302,"WS3","Individual tree or open","low",541.1,281638.7,4870510.9
+303,"WS3","Individual tree or open","middle",567,281737.7,4870510.9
+304,"WS3","Individual tree or open","middle",597.3,281836.8,4870511
+305,"WS3","Individual tree or open","middle",620.8,281935.8,4870511
+306,"WS3","Open","low",552.4,281539.7,4870609.9
+307,"WS3","Inoperable","low",551.1,281638.7,4870609.9
+308,"WS3","Open","middle",581,281737.7,4870610
+309,"WS3","Open","middle",607.1,281836.7,4870610
+310,"WS3","Inoperable","high",637.3,281935.7,4870610.1
+311,"WS3","Individual tree or open","middle",574,281539.7,4870708.9
+312,"WS3","Open","middle",569.3,281638.7,4870708.9
+313,"WS3","Individual tree or open","middle",592.1,281737.7,4870709
+314,"WS3","Inoperable","middle",617.3,281836.7,4870709
+315,"WS3","Inoperable","high",655.9,281935.7,4870709.1
+316,"WS3","Inoperable","middle",602.4,281539.7,4870807.9
+317,"WS3","Inoperable","middle",595.1,281638.7,4870808
+318,"WS3","Individual tree or open","middle",602.3,281737.7,4870808
+319,"WS3","Inoperable","middle",624,281836.7,4870808.1
+320,"WS3","Inoperable","high",661.9,281935.7,4870808.1
+321,"WS3","Inoperable","high",649.1,281440.7,4870906.9
+322,"WS3","Open","high",629.6,281539.7,4870906.9
+323,"WS3","Open","middle",621,281638.7,4870907
+324,"WS3","Individual tree or open","middle",618.5,281737.7,4870907
+325,"WS3","Inoperable","high",634.3,281836.7,4870907.1
+326,"WS3","Inoperable","high",661.4,281935.7,4870907.1
+327,"WS3","Inoperable","high",679.6,281440.7,4871005.9
+328,"WS3","Inoperable","high",660.9,281539.7,4871006
+329,"WS3","Inoperable","high",650.3,281638.7,4871006
+330,"WS3","Individual tree or open","high",643.4,281737.7,4871006.1
+331,"WS3","Individual tree or open","high",654.1,281836.7,4871006.1
+332,"WS3","Individual tree or open","high",665.1,281935.7,4871006.2
+333,"WS3","Inoperable","high",709.9,281440.7,4871104.9
+334,"WS3","Inoperable","high",691.6,281539.7,4871105
+335,"WS3","Individual tree or open","high",676.3,281638.7,4871105
+336,"WS3","Individual tree or open","high",666.1,281737.7,4871105.1
+337,"WS3","Individual tree or open","high",667.8,281836.7,4871105.1
+338,"WS3","Individual tree or open","high",708,281539.7,4871204
+339,"WS3","Individual tree or open","high",699.6,281638.7,4871204.1
+340,"WS3","Individual tree or open","high",686.1,281737.7,4871204.1

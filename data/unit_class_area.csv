@@ -1,0 +1,185 @@
+"unit_id","opclass","band","ha"
+"D1-01","Individual tree or open","low",0.0409
+"D1-01","Individual tree or open","middle",0.2907
+"D1-01","Open","high",0.0399
+"D1-01","Open","low",0.0285
+"D1-01","Open","middle",0.1481
+"D1-02","Individual tree or open","high",0.228
+"D1-02","Individual tree or open","middle",0.0697
+"D1-02","Open","high",0.019
+"D1-03","Individual tree or open","low",0.2882
+"D1-03","Open","low",0.0543
+"D1-04","Individual tree or open","middle",0.3479
+"D1-05","Individual tree or open","low",0.3447
+"D1-05","Open","low",0.1185
+"D1-06","Individual tree or open","low",0.2481
+"D1-06","Open","low",0.2223
+"D1-06","Open","middle",0.0661
+"D1-07","Individual tree or open","middle",0.0923
+"D1-07","Open","low",0.0054
+"D1-07","Open","middle",0.2776
+"D1-inoperable","Inoperable","high",0.0015
+"D1-inoperable","Inoperable","low",1.0265
+"D1-inoperable","Inoperable","middle",0.0144
+"D5-01","Individual tree or open","low",0.0078
+"D5-01","Open","low",0.2998
+"D5-01","Open","middle",2e-04
+"D5-02","Individual tree or open","low",0.1065
+"D5-02","Open","low",0.231
+"D5-03","Individual tree or open","low",0.1088
+"D5-03","Open","low",0.306
+"D5-04","Individual tree or open","low",0.3727
+"D5-04","Open","low",0.0011
+"D5-05","Individual tree or open","low",0.2745
+"D5-05","Open","low",0.1385
+"D5-06","Individual tree or open","low",0.377
+"D5-07","Individual tree or open","low",0.3883
+"D5-07","Open","low",0.0269
+"D5-inoperable","Inoperable","low",1.2928
+"D5-inoperable","Inoperable","middle",0.4445
+"D6-01","Individual tree or open","low",0.2432
+"D6-01","Open","low",0.282
+"D6-02","Individual tree or open","low",0.0014
+"D6-02","Open","low",0.3114
+"D6-03","Open","low",0.2219
+"D6-03","Open","middle",0.0302
+"D6-04","Open","low",0.4736
+"D6-05","Open","low",0.4083
+"D6-06","Open","low",0.5196
+"D6-07","Individual tree or open","low",0.0207
+"D6-07","Open","low",0.3465
+"D6-inoperable","Inoperable","low",4.4138
+"D6-inoperable","Inoperable","middle",0.19
+"PB headwaters","Individual tree or open","high",1.335
+"PB headwaters","Inoperable","high",0.664
+"corridor-01","Individual tree or open","high",0.4255
+"corridor-01","Open","high",0.0036
+"corridor-02","Individual tree or open","high",0.5827
+"corridor-03","Individual tree or open","high",0.0027
+"corridor-03","Individual tree or open","middle",0.0912
+"corridor-03","Open","high",0.1271
+"corridor-03","Open","middle",0.0535
+"corridor-04","Individual tree or open","high",0.2083
+"corridor-04","Individual tree or open","middle",0.1832
+"corridor-04","Open","high",0.1348
+"corridor-04","Open","middle",5e-04
+"corridor-05","Individual tree or open","middle",0.3666
+"corridor-05","Open","middle",0.021
+"corridor-06","Individual tree or open","middle",0.2564
+"corridor-06","Open","middle",0.199
+"corridor-07","Individual tree or open","low",0.1624
+"corridor-07","Individual tree or open","middle",0.1979
+"corridor-07","Open","low",0.0506
+"corridor-07","Open","middle",0.1508
+"corridor-08","Individual tree or open","middle",0.4981
+"corridor-09","Individual tree or open","middle",0.089
+"corridor-09","Open","low",0.0289
+"corridor-09","Open","middle",0.3129
+"corridor-10","Individual tree or open","low",0.0385
+"corridor-10","Open","low",0.2081
+"corridor-10","Open","middle",0.0216
+"corridor-11","Open","low",0.3803
+"corridor-12","Individual tree or open","low",0.233
+"corridor-inoperable","Inoperable","high",0.4645
+"corridor-inoperable","Inoperable","low",0.4916
+"corridor-inoperable","Inoperable","middle",0.3527
+"d1","Individual tree or open","high",0.2603
+"d1","Individual tree or open","low",0.1855
+"d1","Individual tree or open","middle",0.6426
+"d1","Inoperable","high",0.0187
+"d1","Inoperable","low",0.0088
+"d1","Open","high",0.5628
+"d1","Open","low",0.0334
+"d1","Open","middle",0.3433
+"d2","Individual tree or open","high",0.1663
+"d2","Individual tree or open","low",0.8263
+"d2","Individual tree or open","middle",1.9958
+"d2","Inoperable","high",0.6057
+"d2","Inoperable","low",0.1014
+"d2","Inoperable","middle",1.2296
+"d2","Open","low",0.768
+"d2","Open","middle",0.8863
+"d3","Individual tree or open","low",0.4734
+"d3","Inoperable","low",0.4691
+"d3","Inoperable","middle",0.1339
+"d3","Open","low",1.6656
+"d3","Open","middle",0.2631
+"e0a","Individual tree or open","high",0.0373
+"e0a","Individual tree or open","low",0.2491
+"e0a","Individual tree or open","middle",0.6797
+"e0a","Inoperable","high",0.6249
+"e0a","Inoperable","low",0.1539
+"e0a","Inoperable","middle",0.0128
+"e0a","Open","high",0.2568
+"e0a","Open","middle",0.5268
+"e0b","Individual tree or open","high",0.0055
+"e0b","Individual tree or open","low",0.2393
+"e0b","Individual tree or open","middle",0.047
+"e0b","Inoperable","high",0.1309
+"e0b","Inoperable","low",0.0261
+"e0b","Inoperable","middle",0.0212
+"e0b","Open","high",0.0059
+"e0b","Open","low",0.0098
+"e0b","Open","middle",0.6035
+"e0c","Individual tree or open","low",0.2047
+"e0c","Inoperable","high",0.4974
+"e0c","Inoperable","low",0.0455
+"e0c","Inoperable","middle",0.0029
+"e0c","Open","high",0.0123
+"e0c","Open","low",0.0437
+"e0c","Open","middle",0.4975
+"e1","Individual tree or open","low",0.0506
+"e1","Individual tree or open","middle",0.3035
+"e1","Inoperable","high",0.4414
+"e1","Inoperable","low",0.1639
+"e1","Inoperable","middle",0.1519
+"e1","Open","middle",0.5774
+"e2","Individual tree or open","middle",0.4096
+"e2","Inoperable","high",1.0241
+"e2","Inoperable","low",0.0124
+"e2","Inoperable","middle",0.2435
+"e2","Open","low",0.0086
+"e2","Open","middle",0.2614
+"e3","Individual tree or open","high",0.2209
+"e3","Individual tree or open","middle",0.8584
+"e3","Inoperable","high",1.5412
+"e3","Inoperable","middle",0.0369
+"e3","Open","high",0.1751
+"e3","Open","middle",0.0913
+"e4","Individual tree or open","high",1.9086
+"e4","Individual tree or open","middle",0.1457
+"e4","Inoperable","high",0.347
+"e4","Inoperable","middle",0.1863
+"e4","Open","high",0.3026
+"e4","Open","middle",0.0179
+"e5","Individual tree or open","high",0.1746
+"e5","Individual tree or open","middle",0.2945
+"e5","Inoperable","middle",0.0037
+"e5","Open","high",0.1642
+"e5","Open","middle",0.0185
+"w1","Individual tree or open","low",0.1705
+"w1","Individual tree or open","middle",0.2585
+"w1","Inoperable","high",1.3556
+"w1","Inoperable","low",0.001
+"w1","Inoperable","middle",0.9353
+"w1","Open","high",0.2326
+"w1","Open","low",0.0841
+"w1","Open","middle",0.3719
+"w2","Individual tree or open","high",0.0719
+"w2","Individual tree or open","middle",0.3354
+"w2","Inoperable","high",1.618
+"w2","Inoperable","middle",0.0849
+"w2","Open","high",0.6075
+"w2","Open","middle",0.6249
+"w3","Individual tree or open","high",0.6624
+"w3","Individual tree or open","middle",0.1833
+"w3","Inoperable","high",1.4543
+"w3","Inoperable","middle",0.2108
+"w3","Open","high",0.596
+"w3","Open","middle",0.5041
+"w4","Individual tree or open","high",1.1734
+"w4","Individual tree or open","middle",0.0544
+"w4","Inoperable","high",0.4809
+"w4","Open","high",0.5632
+"w5","Individual tree or open","high",0.9924
+"w5","Inoperable","high",0.1828

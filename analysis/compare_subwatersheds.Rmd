@@ -1,0 +1,164 @@
+---
+title: "Subwatershed similarity: `r if (nzchar(params$design)) tools::file_path_sans_ext(basename(params$design)) else params$preset`"
+output:
+  html_document:
+    toc: true
+params:
+  design: "designs/ninas_table.csv"   # design whose pairs to check; "" for none
+  units: "exp2"                       # "exp2" (10 Experiment 2 subwatersheds), "all" (17), or "w1, w2, d3"
+  preset: "dec21"                     # "dec21" (default) or "dec14"
+  variables: ""                       # optional: columns of data/subwatershed_variables.csv, replacing the preset
+  weights: ""                         # optional: one weight per term, e.g. "2, 1, 1"
+---
+
+<!--
+INPUTS: set them in the params block above, or run from R:
+  source("R/planner.R"); run_design("designs/my_design.csv")
+Usually only `design` changes; the rest have sensible defaults.
+-->
+
+## Inputs
+
+| Input | Value | What it is |
+|---|---|---|
+| `design` | `r if (nzchar(params$design)) basename(params$design) else "(none)"` | design whose pairs are checked: units sharing a `pair` label, each control against the others |
+| `units` | `r params$units` | subwatersheds compared: `exp2` = the 10 Experiment 2 units, `all` = all 17, or a list |
+| `preset` | `r params$preset` | `dec21` = sawlog value, sawlog volume, bedrock soils; `dec14` = terrain, soil units, operability |
+| `variables` | `r if (nzchar(params$variables)) params$variables else "(preset)"` | optional custom variables, replacing the preset |
+| `weights` | `r if (nzchar(params$weights)) params$weights else "(equal)"` | optional weights, one per term |
+
+**How similarity works (default).** Two subwatersheds are compared on sawlog value per acre, sawlog volume per acre
+and the share of bedrock-controlled soils, all within the harvest unit. Each difference is divided by its range
+across the subwatersheds compared; similarity = 1 − the mean of the three (1 = identical).
+
+```{r setup, include = FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
+library(ggplot2)
+
+# Paths: this file runs in analysis/, so the repository is one folder up
+repo <- normalizePath("..")
+source(file.path(repo, "R", "planner.R"))
+source(file.path(repo, "R", "similarity.R"))
+split_list <- function(x) trimws(strsplit(x, ",")[[1]])
+
+# Subwatersheds to compare
+variables <- read_subwatershed_variables(repo)
+units <- switch(params$units, exp2 = EXP2_UNITS, all = variables$unit_id, split_list(params$units))
+
+# What they are compared on
+terms <- if (nzchar(params$variables)) terms_from_vars(split_list(params$variables)) else preset_terms(params$preset)
+if (nzchar(params$weights)) {
+  w <- as.numeric(split_list(params$weights))
+  if (length(w) != length(terms)) stop("Give one weight per term (", length(terms), " terms).")
+  for (k in seq_along(terms)) terms[[k]]$weight <- w[k]
+}
+
+# Similarity of every pair
+sim <- similarity(variables, units, terms)
+
+# Pairs in the design (if one is given)
+design_pairs_found <- NULL
+run_name <- params$preset
+if (nzchar(params$design)) {
+  design_file <- params$design
+  if (!file.exists(design_file)) design_file <- file.path(repo, design_file)
+  design_pairs_found <- design_pairs(expand_design(design_file, read_inputs(repo)$units, warn = FALSE))
+  design_pairs_found <- design_pairs_found[design_pairs_found$unit_a %in% units & design_pairs_found$unit_b %in% units, ]
+  run_name <- tools::file_path_sans_ext(basename(design_file))
+}
+
+out <- file.path(repo, "outputs", run_name)
+dir.create(out, recursive = TRUE, showWarnings = FALSE)
+round_all <- function(d, k) mutate(d, across(where(is.numeric), \(x) round(x, k)))
+term_names <- vapply(terms, `[[`, "", "name")
+```
+
+## 1. Pairs in the design
+
+```{r pairs}
+if (!is.null(design_pairs_found) && nrow(design_pairs_found) > 0) {
+  checked <- check_pairs(sim, design_pairs_found)
+  write.csv(round_all(checked, 3), file.path(out, "pair_check.csv"), row.names = FALSE)
+  knitr::kable(checked |> transmute(
+    Pair = pair_label, `Unit A` = unit_a, `Unit B` = unit_b,
+    Similarity = round(similarity, 2),
+    Rank = paste(rank, "of", of),
+    `Best other partner for A` = sprintf("%s (%.2f)", best_other_for_a, sim_best_a),
+    `Best other partner for B` = sprintf("%s (%.2f)", best_other_for_b, sim_best_b)))
+} else {
+  cat("No design pairs to check.")
+}
+```
+
+Rank 1 = the most similar of all pairs compared.
+
+## 2. Heat map
+
+```{r heatmap, fig.width = 8, fig.height = 7}
+order <- cluster_order(sim)
+S <- sim$S[order, order]
+write.csv(round(S, 3), file.path(out, "similarity_matrix.csv"))
+
+cells <- expand.grid(a = factor(order, levels = order), b = factor(order, levels = rev(order)))
+cells$similarity <- S[cbind(as.character(cells$a), as.character(cells$b))]
+cells$similarity[cells$a == cells$b] <- NA
+in_design <- if (is.null(design_pairs_found)) character(0) else
+  with(design_pairs_found, c(paste(unit_a, unit_b), paste(unit_b, unit_a)))
+cells$in_design <- paste(cells$a, cells$b) %in% in_design
+
+p <- ggplot(cells, aes(a, b, fill = similarity)) +
+  geom_tile(color = "white") +
+  geom_text(aes(label = ifelse(is.na(similarity), "", sprintf("%.2f", similarity)),
+                fontface = ifelse(in_design, "bold", "plain"),
+                color = ifelse(!is.na(similarity) & similarity > 0.55, "white", "black")), size = 3.2) +
+  scale_color_identity() +
+  scale_fill_distiller(palette = "YlGnBu", direction = 1, limits = c(0, 1), na.value = "white",
+                       name = "Similarity\n(1 = identical)") +
+  labs(x = NULL, y = NULL, title = paste("Subwatershed similarity:", paste(term_names, collapse = ", "))) +
+  theme_minimal(base_size = 11) +
+  theme(axis.text.x = element_text(angle = 45, hjust = 1), panel.grid = element_blank())
+p
+ggsave(file.path(out, "similarity_heatmap.png"), p, width = 8, height = 7, dpi = 300, bg = "white")
+```
+
+Similar subwatersheds are placed next to each other. Pairs in the design are in bold. Median similarity
+`r round(median(sim$pairs$similarity), 2)` (range `r round(min(sim$pairs$similarity), 2)` to
+`r round(max(sim$pairs$similarity), 2)`).
+
+## 3. All pairs, most similar first
+
+```{r allpairs}
+write.csv(round_all(sim$pairs, 3), file.path(out, "pairs_ranked.csv"), row.names = FALSE)
+knitr::kable(sim$pairs |> mutate(across(where(is.numeric) & !rank, \(x) round(x, 2))))
+```
+
+The `dissim_` columns show each term's difference (0 = the same, 1 = as far apart as the two extremes).
+
+## 4. The variables
+
+```{r variables}
+used <- unique(unlist(lapply(terms, `[[`, "vars")))
+values <- variables[match(units, variables$unit_id), c("unit_id", used)]
+write.csv(values, file.path(out, "variables_used.csv"), row.names = FALSE)
+knitr::kable(values |> mutate(across(where(is.numeric), \(x) signif(x, 3))))
+```
+
+## 5. Which term matters most
+
+```{r sensitivity}
+loo <- leave_one_out(variables, units, terms)
+if (nrow(loo) > 0) {
+  knitr::kable(loo |> transmute(`Term left out` = left_out,
+                                `Rank agreement with all terms` = round(spearman_with_full, 2)))
+} else {
+  cat("Only one term.")
+}
+```
+
+Rank agreement is the Spearman correlation between the pair ranking with all terms and with that term left out;
+the lower it is, the more that term drives the ranking.
+
+---
+
+Files written to `outputs/`r run_name`/`: `pair_check.csv`, `similarity_matrix.csv`, `pairs_ranked.csv`,
+`variables_used.csv`, `similarity_heatmap.png`.

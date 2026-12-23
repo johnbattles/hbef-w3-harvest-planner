@@ -1,0 +1,43 @@
+# ------------------------------------------------------------------------------
+# HARVEST DESIGN TEMPLATE
+#   Map of every unit and its ID: designs/units_map.png (open it beside this file)
+#   1. Copy this file and rename it.
+#   2. Edit the rules at the bottom (below the applies_to line).
+#   3. Run in R:   source(R/planner.R)   then   run_design(designs/<name>.csv)
+#      (put quotes around the two file paths when you type them in R)
+# Lines starting with # are notes. The planner ignores them.
+# ------------------------------------------------------------------------------
+#
+# EACH RULE HAS FOUR COLUMNS
+#   applies_to     which units (codes below)
+#   removal_pct    percent of the unit's basal area to remove (0 to 100)
+#   role           optional label: control / harvest / alternate / reserve
+#   pair           optional stratum label: each control is compared with the others sharing it
+#
+# Rules are read top to bottom. A later rule overrides an earlier one.
+#
+# CODES FOR applies_to
+#   all                     every unit (17 subwatersheds + 33 subunits)
+#   all subwatersheds       the 17 subwatersheds
+#   all subunits            the 33 one-acre subunits
+#   experiment 2            w1  w2  w3  w4  e4  e5  PB headwaters  d1  d2  d3
+#   not in experiment 2     w5  e0a  e0b  e0c  e1  e2  e3
+#   watershed: W3           everything above the W3 weir
+#   watershed: below weir   d1  d2  d3 and the D5 / D1 / D6 subunits
+#   zone: corridor          subunits corridor-01 to corridor-12
+#   zone: D5                subunits D5-01 to D5-07
+#   zone: D1                subunits D1-01 to D1-07
+#   zone: D6                subunits D6-01 to D6-07
+#   unit IDs                one or more IDs separated by ;     e.g.  w1; d3; D6-03
+#
+# Unit areas and limits: designs/units_reference.csv     Map: designs/units_map.png
+#
+# ------------------------------------------------------------------------------
+# YOUR RULES   (to use an example below: delete the # in front of it)
+# ------------------------------------------------------------------------------
+applies_to,removal_pct,role,pair
+all,40,,
+# zone: corridor,0,reserve,
+# e5,0,control,No BC
+# d3,80,harvest,No BC
+# w1; w2,0,control,

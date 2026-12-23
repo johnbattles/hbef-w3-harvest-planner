@@ -1,0 +1,51 @@
+"unit_id","unit_type","zone","watershed","experiment","area_ac","ba_m2","sawlog_value_usd_ac","max_removal_pct"
+"w5","subwatershed","W3","W3","Not in Experiment 2",2.9,32.1,1075,78.7
+"w4","subwatershed","W3","W3","Experiment 2",5.61,62.2,1020,73.6
+"e5","subwatershed","W3","W3","Experiment 2",1.62,19.2,1586,90
+"e4","subwatershed","W3","W3","Experiment 2",7.19,81.8,1075,74.5
+"e3","subwatershed","W3","W3","Not in Experiment 2",7.22,82.1,795,44.1
+"w3","subwatershed","W3","W3","Experiment 2",8.92,100.1,724,50.6
+"w2","subwatershed","W3","W3","Experiment 2",8.26,92,698,47.1
+"e2","subwatershed","W3","W3","Not in Experiment 2",4.84,56.2,595,33
+"w1","subwatershed","W3","W3","Experiment 2",8.43,101.5,576,29.7
+"e1","subwatershed","W3","W3","Not in Experiment 2",4.17,48.1,885,52.4
+"e0c","subwatershed","W3","W3","Not in Experiment 2",3.22,35.7,1036,57.6
+"e0b","subwatershed","W3","W3","Not in Experiment 2",2.69,30.5,1481,80.9
+"e0a","subwatershed","W3","W3","Not in Experiment 2",6.28,71.8,1235,65.7
+"PB headwaters","subwatershed","W3","W3","Experiment 2",4.94,54.2,850,62.8
+"d1","subwatershed","Below the weir","Below the weir","Experiment 2",5.08,59.3,1646,91
+"d2","subwatershed","Below the weir","Below the weir","Experiment 2",16.26,202.3,1417,63.4
+"d3","subwatershed","Below the weir","Below the weir","Experiment 2",7.43,91.2,1703,75.5
+"corridor-01","subunit","W3 main-stem corridor","W3","Subunit",1.06,11.8,1273,92.6
+"corridor-02","subunit","W3 main-stem corridor","W3","Subunit",1.44,16.1,1273,92.6
+"corridor-03","subunit","W3 main-stem corridor","W3","Subunit",0.68,7.9,1511,91.9
+"corridor-04","subunit","W3 main-stem corridor","W3","Subunit",1.3,15.2,1520,91
+"corridor-05","subunit","W3 main-stem corridor","W3","Subunit",0.96,12,1946,88.7
+"corridor-06","subunit","W3 main-stem corridor","W3","Subunit",1.12,13.5,1678,91.9
+"corridor-07","subunit","W3 main-stem corridor","W3","Subunit",1.39,16.6,2085,92.9
+"corridor-08","subunit","W3 main-stem corridor","W3","Subunit",1.23,15.6,1984,88.2
+"corridor-09","subunit","W3 main-stem corridor","W3","Subunit",1.06,12.3,1479,94.7
+"corridor-10","subunit","W3 main-stem corridor","W3","Subunit",0.66,8.4,2101,92.2
+"corridor-11","subunit","W3 main-stem corridor","W3","Subunit",0.94,12.2,2025,91.1
+"corridor-12","subunit","W3 main-stem corridor","W3","Subunit",0.58,6.7,2970,96
+"D5-01","subunit","D-5 lobe","Below the weir","Subunit",0.76,9.9,2049,91.2
+"D5-02","subunit","D-5 lobe","Below the weir","Subunit",0.83,10.5,2324,92.5
+"D5-03","subunit","D-5 lobe","Below the weir","Subunit",1.02,13,2273,92.3
+"D5-04","subunit","D-5 lobe","Below the weir","Subunit",0.92,10.7,2968,96
+"D5-05","subunit","D-5 lobe","Below the weir","Subunit",1.02,12.3,2653,94.2
+"D5-06","subunit","D-5 lobe","Below the weir","Subunit",0.93,10.8,2970,96
+"D5-07","subunit","D-5 lobe","Below the weir","Subunit",1.03,12,2909,95.6
+"D1-01","subunit","rest of D-1","Below the weir","Subunit",1.35,16.3,1819,91.5
+"D1-02","subunit","rest of D-1","Below the weir","Subunit",0.78,9,1429,91.5
+"D1-03","subunit","rest of D-1","Below the weir","Subunit",0.85,10,2821,95.1
+"D1-04","subunit","rest of D-1","Below the weir","Subunit",0.86,10.9,1984,88.2
+"D1-05","subunit","rest of D-1","Below the weir","Subunit",1.15,13.7,2729,94.6
+"D1-06","subunit","rest of D-1","Below the weir","Subunit",1.33,16.1,2371,93.9
+"D1-07","subunit","rest of D-1","Below the weir","Subunit",0.93,10.7,1467,94.7
+"D6-01","subunit","D-6","Below the weir","Subunit",1.3,16,2463,93.2
+"D6-02","subunit","D-6","Below the weir","Subunit",0.77,10,2030,91.1
+"D6-03","subunit","D-6","Below the weir","Subunit",0.62,8,1937,91.7
+"D6-04","subunit","D-6","Below the weir","Subunit",1.17,15.2,2025,91.1
+"D6-05","subunit","D-6","Below the weir","Subunit",1.01,13.1,2025,91.1
+"D6-06","subunit","D-6","Below the weir","Subunit",1.28,16.7,2025,91.1
+"D6-07","subunit","D-6","Below the weir","Subunit",0.91,11.7,2079,91.3

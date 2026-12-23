@@ -1,0 +1,7 @@
+outputs/*
+!outputs/.gitkeep
+*_files/
+.Rhistory
+.RData
+.Rproj.user/
+*.html

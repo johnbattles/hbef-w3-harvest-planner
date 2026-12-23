@@ -1,0 +1,515 @@
+point,stand,stand_name,spp_code,species,dbh_in,sawlogs,product,product_name
+112,1,WS Zero,541,White ash,20,,3,UGS
+112,1,WS Zero,541,White ash,20,,3,UGS
+112,1,WS Zero,541,White ash,20,,3,UGS
+112,1,WS Zero,318,Sugar maple,20,2,1,Sawtimber
+112,1,WS Zero,541,White ash,18,4,1,Sawtimber
+112,1,WS Zero,371,Yellow birch,18,3,1,Sawtimber
+112,1,WS Zero,371,Yellow birch,10,,2,AGS
+119,1,WS Zero,531,American beech,6,,3,UGS
+119,1,WS Zero,318,Sugar maple,8,,3,UGS
+119,1,WS Zero,318,Sugar maple,12,1,1,Sawtimber
+119,1,WS Zero,371,Yellow birch,24,,3,UGS
+119,1,WS Zero,371,Yellow birch,12,,3,UGS
+119,1,WS Zero,371,Yellow birch,16,,3,UGS
+119,1,WS Zero,318,Sugar maple,16,2,1,Sawtimber
+125,1,WS Zero,318,Sugar maple,16,,3,UGS
+125,1,WS Zero,318,Sugar maple,16,,3,UGS
+125,1,WS Zero,531,American beech,16,,3,UGS
+125,1,WS Zero,531,American beech,10,,3,UGS
+107,1,WS Zero,541,White ash,30,5,1,Sawtimber
+107,1,WS Zero,318,Sugar maple,18,3,1,Sawtimber
+107,1,WS Zero,318,Sugar maple,20,3,1,Sawtimber
+107,1,WS Zero,531,American beech,10,,3,UGS
+107,1,WS Zero,531,American beech,8,,3,UGS
+108,1,WS Zero,318,Sugar maple,8,,2,AGS
+108,1,WS Zero,371,Yellow birch,14,2,1,Sawtimber
+108,1,WS Zero,318,Sugar maple,10,,2,AGS
+108,1,WS Zero,541,White ash,12,2,1,Sawtimber
+108,1,WS Zero,541,White ash,22,5,1,Sawtimber
+104,1,WS Zero,371,Yellow birch,24,2,1,Sawtimber
+104,1,WS Zero,371,Yellow birch,10,,2,AGS
+104,1,WS Zero,531,American beech,12,,3,UGS
+104,1,WS Zero,531,American beech,14,,3,UGS
+104,1,WS Zero,531,American beech,24,,3,UGS
+104,1,WS Zero,371,Yellow birch,20,,3,UGS
+104,1,WS Zero,371,Yellow birch,18,3,1,Sawtimber
+120,1,WS Zero,318,Sugar maple,8,,3,UGS
+120,1,WS Zero,318,Sugar maple,16,3,1,Sawtimber
+120,1,WS Zero,371,Yellow birch,10,,3,UGS
+120,1,WS Zero,371,Yellow birch,18,2,1,Sawtimber
+120,1,WS Zero,371,Yellow birch,18,2,1,Sawtimber
+120,1,WS Zero,371,Yellow birch,16,1,1,Sawtimber
+120,1,WS Zero,541,White ash,18,,3,UGS
+120,1,WS Zero,371,Yellow birch,24,3,1,Sawtimber
+113,1,WS Zero,318,Sugar maple,12,1,1,Sawtimber
+113,1,WS Zero,541,White ash,26,4,1,Sawtimber
+113,1,WS Zero,541,White ash,20,4,1,Sawtimber
+113,1,WS Zero,371,Yellow birch,14,1,1,Sawtimber
+113,1,WS Zero,371,Yellow birch,24,,4,Cavity
+102,1,WS Zero,541,White ash,20,,3,UGS
+102,1,WS Zero,318,Sugar maple,20,,4,Cavity
+102,1,WS Zero,318,Sugar maple,6,,2,AGS
+102,1,WS Zero,541,White ash,8,,3,UGS
+102,1,WS Zero,371,Yellow birch,30,,4,Cavity
+101,1,WS Zero,531,American beech,8,,3,UGS
+101,1,WS Zero,531,American beech,6,,2,AGS
+101,1,WS Zero,541,White ash,16,3,1,Sawtimber
+101,1,WS Zero,318,Sugar maple,12,,3,UGS
+101,1,WS Zero,371,Yellow birch,18,,3,UGS
+101,1,WS Zero,261,Hemlock,22,4,1,Sawtimber
+115,1,WS Zero,316,Red maple,16,,3,UGS
+115,1,WS Zero,316,Red maple,18,2,1,Sawtimber
+115,1,WS Zero,316,Red maple,18,2,1,Sawtimber
+115,1,WS Zero,371,Yellow birch,14,1,1,Sawtimber
+115,1,WS Zero,531,American beech,12,,3,UGS
+115,1,WS Zero,375,White birch,14,2,1,Sawtimber
+123,1,WS Zero,318,Sugar maple,26,3,1,Sawtimber
+123,1,WS Zero,318,Sugar maple,14,2,1,Sawtimber
+123,1,WS Zero,261,Hemlock,16,2,1,Sawtimber
+123,1,WS Zero,261,Hemlock,18,3,1,Sawtimber
+123,1,WS Zero,316,Red maple,12,2,1,Sawtimber
+123,1,WS Zero,371,Yellow birch,10,,3,UGS
+123,1,WS Zero,531,American beech,8,,3,UGS
+123,1,WS Zero,531,American beech,6,,3,UGS
+124,1,WS Zero,316,Red maple,12,,3,UGS
+124,1,WS Zero,316,Red maple,14,,3,UGS
+124,1,WS Zero,316,Red maple,18,3,1,Sawtimber
+124,1,WS Zero,371,Yellow birch,30,,4,Cavity
+124,1,WS Zero,371,Yellow birch,28,,4,Cavity
+124,1,WS Zero,318,Sugar maple,14,2,1,Sawtimber
+124,1,WS Zero,318,Sugar maple,16,3,1,Sawtimber
+118,1,WS Zero,531,American beech,6,,2,AGS
+118,1,WS Zero,531,American beech,6,,3,UGS
+118,1,WS Zero,531,American beech,8,,2,AGS
+118,1,WS Zero,316,Red maple,12,1,1,Sawtimber
+118,1,WS Zero,316,Red maple,12,1,1,Sawtimber
+118,1,WS Zero,316,Red maple,10,,3,UGS
+118,1,WS Zero,371,Yellow birch,22,,4,Cavity
+122,1,WS Zero,371,Yellow birch,20,1,1,Sawtimber
+122,1,WS Zero,371,Yellow birch,14,1,1,Sawtimber
+122,1,WS Zero,541,White ash,20,3,1,Sawtimber
+122,1,WS Zero,541,White ash,16,4,1,Sawtimber
+117,1,WS Zero,371,Yellow birch,24,,4,Cavity
+117,1,WS Zero,371,Yellow birch,18,1,1,Sawtimber
+117,1,WS Zero,316,Red maple,18,2,1,Sawtimber
+117,1,WS Zero,316,Red maple,8,,3,UGS
+117,1,WS Zero,316,Red maple,8,,3,UGS
+117,1,WS Zero,375,White birch,12,,3,UGS
+117,1,WS Zero,531,American beech,6,,3,UGS
+116,1,WS Zero,531,American beech,6,,3,UGS
+116,1,WS Zero,531,American beech,8,,3,UGS
+116,1,WS Zero,371,Yellow birch,20,,4,Cavity
+116,1,WS Zero,371,Yellow birch,16,2,1,Sawtimber
+116,1,WS Zero,316,Red maple,28,,4,Cavity
+116,1,WS Zero,316,Red maple,28,,4,Cavity
+116,1,WS Zero,316,Red maple,12,1,1,Sawtimber
+116,1,WS Zero,318,Sugar maple,14,,3,UGS
+111,1,WS Zero,97,Red spruce,18,5,1,Sawtimber
+111,1,WS Zero,261,Hemlock,16,3,1,Sawtimber
+111,1,WS Zero,531,American beech,8,,3,UGS
+111,1,WS Zero,316,Red maple,12,1,1,Sawtimber
+111,1,WS Zero,316,Red maple,18,,3,UGS
+111,1,WS Zero,316,Red maple,16,2,1,Sawtimber
+111,1,WS Zero,316,Red maple,16,,3,UGS
+111,1,WS Zero,371,Yellow birch,6,,2,AGS
+111,1,WS Zero,356,Serviceberry,6,,3,UGS
+121,1,WS Zero,541,White ash,24,4,1,Sawtimber
+121,1,WS Zero,316,Red maple,18,,3,UGS
+121,1,WS Zero,318,Sugar maple,16,,3,UGS
+121,1,WS Zero,318,Sugar maple,6,,2,AGS
+121,1,WS Zero,318,Sugar maple,8,,2,AGS
+121,1,WS Zero,318,Sugar maple,10,,2,AGS
+121,1,WS Zero,371,Yellow birch,24,2,1,Sawtimber
+114,1,WS Zero,318,Sugar maple,12,1,1,Sawtimber
+114,1,WS Zero,318,Sugar maple,18,3,1,Sawtimber
+114,1,WS Zero,318,Sugar maple,14,,2,AGS
+114,1,WS Zero,541,White ash,20,5,1,Sawtimber
+114,1,WS Zero,541,White ash,22,4,1,Sawtimber
+114,1,WS Zero,318,Sugar maple,18,,3,UGS
+114,1,WS Zero,371,Yellow birch,28,,4,Cavity
+109,1,WS Zero,371,Yellow birch,20,2,1,Sawtimber
+109,1,WS Zero,531,American beech,8,,3,UGS
+109,1,WS Zero,541,White ash,20,4,1,Sawtimber
+109,1,WS Zero,541,White ash,20,4,1,Sawtimber
+109,1,WS Zero,318,Sugar maple,18,4,1,Sawtimber
+109,1,WS Zero,318,Sugar maple,16,3,1,Sawtimber
+110,1,WS Zero,531,American beech,6,,3,UGS
+110,1,WS Zero,531,American beech,24,,4,Cavity
+110,1,WS Zero,371,Yellow birch,18,3,1,Sawtimber
+110,1,WS Zero,371,Yellow birch,24,,4,Cavity
+110,1,WS Zero,318,Sugar maple,10,,3,UGS
+110,1,WS Zero,316,Red maple,16,,3,UGS
+110,1,WS Zero,316,Red maple,22,2,1,Sawtimber
+106,1,WS Zero,318,Sugar maple,22,3,1,Sawtimber
+106,1,WS Zero,371,Yellow birch,22,2,1,Sawtimber
+106,1,WS Zero,371,Yellow birch,16,3,1,Sawtimber
+106,1,WS Zero,531,American beech,16,,3,UGS
+105,1,WS Zero,261,Hemlock,14,1,1,Sawtimber
+105,1,WS Zero,371,Yellow birch,12,1,1,Sawtimber
+105,1,WS Zero,371,Yellow birch,20,3,1,Sawtimber
+105,1,WS Zero,531,American beech,8,,3,UGS
+105,1,WS Zero,531,American beech,8,,3,UGS
+105,1,WS Zero,318,Sugar maple,8,,2,AGS
+103,1,WS Zero,743,Aspen,24,4,1,Sawtimber
+103,1,WS Zero,318,Sugar maple,28,,4,Cavity
+103,1,WS Zero,318,Sugar maple,12,1,1,Sawtimber
+103,1,WS Zero,371,Yellow birch,16,2,1,Sawtimber
+103,1,WS Zero,371,Yellow birch,22,2,1,Sawtimber
+103,1,WS Zero,541,White ash,32,4,1,Sawtimber
+103,1,WS Zero,531,American beech,16,,3,UGS
+103,1,WS Zero,531,American beech,12,,3,UGS
+204,2,WS2,318,Sugar maple,18,2,1,Sawtimber
+204,2,WS2,531,American beech,20,,3,UGS
+204,2,WS2,371,Yellow birch,26,,4,Cavity
+204,2,WS2,531,American beech,6,,2,AGS
+204,2,WS2,371,Yellow birch,16,,3,UGS
+207,2,WS2,371,Yellow birch,10,,3,UGS
+207,2,WS2,371,Yellow birch,14,,3,UGS
+207,2,WS2,316,Red maple,6,,3,UGS
+207,2,WS2,316,Red maple,10,,2,AGS
+207,2,WS2,531,American beech,6,,3,UGS
+210,2,WS2,371,Yellow birch,6,,3,UGS
+210,2,WS2,371,Yellow birch,6,,3,UGS
+210,2,WS2,371,Yellow birch,8,,2,AGS
+210,2,WS2,318,Sugar maple,12,1,1,Sawtimber
+211,2,WS2,371,Yellow birch,6,,3,UGS
+211,2,WS2,371,Yellow birch,10,,2,AGS
+211,2,WS2,371,Yellow birch,16,2,1,Sawtimber
+211,2,WS2,375,White birch,12,,3,UGS
+211,2,WS2,316,Red maple,10,,3,UGS
+212,2,WS2,371,Yellow birch,16,,3,UGS
+212,2,WS2,371,Yellow birch,8,,3,UGS
+212,2,WS2,318,Sugar maple,10,,3,UGS
+212,2,WS2,371,Yellow birch,10,,3,UGS
+212,2,WS2,541,White ash,14,3,1,Sawtimber
+212,2,WS2,743,Aspen,14,1,1,Sawtimber
+213,2,WS2,371,Yellow birch,6,,3,UGS
+213,2,WS2,371,Yellow birch,8,,3,UGS
+213,2,WS2,371,Yellow birch,8,,2,AGS
+213,2,WS2,371,Yellow birch,8,,2,AGS
+213,2,WS2,371,Yellow birch,10,,2,AGS
+213,2,WS2,371,Yellow birch,12,1,1,Sawtimber
+213,2,WS2,743,Aspen,16,,3,UGS
+202,2,WS2,531,American beech,10,,3,UGS
+202,2,WS2,371,Yellow birch,20,,3,UGS
+202,2,WS2,318,Sugar maple,10,,2,AGS
+202,2,WS2,318,Sugar maple,12,1,1,Sawtimber
+202,2,WS2,318,Sugar maple,18,2,1,Sawtimber
+202,2,WS2,318,Sugar maple,24,,4,Cavity
+202,2,WS2,318,Sugar maple,16,1,1,Sawtimber
+214,2,WS2,375,White birch,8,,2,AGS
+214,2,WS2,371,Yellow birch,6,,2,AGS
+214,2,WS2,318,Sugar maple,8,,2,AGS
+214,2,WS2,531,American beech,10,,3,UGS
+217,2,WS2,12,Balsam fir,6,,3,UGS
+217,2,WS2,12,Balsam fir,10,,3,UGS
+220,2,WS2,97,Red spruce,6,,2,AGS
+220,2,WS2,371,Yellow birch,6,,2,AGS
+220,2,WS2,371,Yellow birch,6,,3,UGS
+219,2,WS2,371,Yellow birch,12,,3,UGS
+219,2,WS2,371,Yellow birch,12,,3,UGS
+219,2,WS2,371,Yellow birch,10,,3,UGS
+219,2,WS2,371,Yellow birch,8,,3,UGS
+218,2,WS2,12,Balsam fir,12,1,1,Sawtimber
+218,2,WS2,12,Balsam fir,10,1,1,Sawtimber
+218,2,WS2,12,Balsam fir,8,,3,UGS
+218,2,WS2,318,Sugar maple,12,,3,UGS
+215,2,WS2,371,Yellow birch,14,,3,UGS
+215,2,WS2,371,Yellow birch,14,,3,UGS
+215,2,WS2,371,Yellow birch,8,,3,UGS
+215,2,WS2,371,Yellow birch,8,,2,AGS
+216,2,WS2,371,Yellow birch,10,,3,UGS
+216,2,WS2,371,Yellow birch,10,,3,UGS
+216,2,WS2,375,White birch,10,,3,UGS
+216,2,WS2,318,Sugar maple,12,1,1,Sawtimber
+216,2,WS2,318,Sugar maple,12,1,1,Sawtimber
+216,2,WS2,318,Sugar maple,6,,3,UGS
+216,2,WS2,371,Yellow birch,8,,3,UGS
+216,2,WS2,371,Yellow birch,8,,3,UGS
+208,2,WS2,371,Yellow birch,10,,2,AGS
+208,2,WS2,371,Yellow birch,10,,2,AGS
+208,2,WS2,371,Yellow birch,12,,3,UGS
+208,2,WS2,371,Yellow birch,8,,2,AGS
+208,2,WS2,371,Yellow birch,14,1,1,Sawtimber
+208,2,WS2,371,Yellow birch,8,,3,UGS
+209,2,WS2,541,White ash,18,3,1,Sawtimber
+209,2,WS2,318,Sugar maple,10,,2,AGS
+205,2,WS2,541,White ash,14,3,1,Sawtimber
+205,2,WS2,371,Yellow birch,10,,2,AGS
+205,2,WS2,531,American beech,6,,3,UGS
+205,2,WS2,318,Sugar maple,8,,3,UGS
+205,2,WS2,371,Yellow birch,10,,3,UGS
+205,2,WS2,371,Yellow birch,10,,3,UGS
+205,2,WS2,371,Yellow birch,12,1,1,Sawtimber
+206,2,WS2,541,White ash,6,,3,UGS
+206,2,WS2,541,White ash,16,4,1,Sawtimber
+206,2,WS2,371,Yellow birch,14,2,1,Sawtimber
+206,2,WS2,315,Striped maple,8,,3,UGS
+206,2,WS2,541,White ash,12,2,1,Sawtimber
+201,2,WS2,375,White birch,14,3,1,Sawtimber
+201,2,WS2,318,Sugar maple,6,,3,UGS
+201,2,WS2,318,Sugar maple,6,,3,UGS
+201,2,WS2,371,Yellow birch,6,,2,AGS
+201,2,WS2,371,Yellow birch,8,,2,AGS
+201,2,WS2,371,Yellow birch,8,,2,AGS
+201,2,WS2,318,Sugar maple,10,,2,AGS
+203,2,WS2,371,Yellow birch,6,,2,AGS
+203,2,WS2,371,Yellow birch,8,,2,AGS
+203,2,WS2,743,Aspen,14,,3,UGS
+203,2,WS2,743,Aspen,12,,3,UGS
+203,2,WS2,541,White ash,8,,2,AGS
+203,2,WS2,743,Aspen,12,1,1,Sawtimber
+321,3,WS3,318,Sugar maple,16,1,1,Sawtimber
+321,3,WS3,318,Sugar maple,14,2,1,Sawtimber
+321,3,WS3,318,Sugar maple,20,,3,UGS
+321,3,WS3,318,Sugar maple,16,2,1,Sawtimber
+321,3,WS3,318,Sugar maple,8,,2,AGS
+321,3,WS3,531,American beech,8,,3,UGS
+322,3,WS3,371,Yellow birch,20,2,1,Sawtimber
+322,3,WS3,371,Yellow birch,20,2,1,Sawtimber
+322,3,WS3,531,American beech,6,,3,UGS
+322,3,WS3,531,American beech,6,,3,UGS
+322,3,WS3,371,Yellow birch,14,3,1,Sawtimber
+322,3,WS3,318,Sugar maple,16,4,1,Sawtimber
+322,3,WS3,318,Sugar maple,14,3,1,Sawtimber
+322,3,WS3,318,Sugar maple,14,3,1,Sawtimber
+322,3,WS3,531,American beech,8,,3,UGS
+316,3,WS3,371,Yellow birch,26,,4,Cavity
+316,3,WS3,531,American beech,6,,3,UGS
+316,3,WS3,531,American beech,6,,3,UGS
+316,3,WS3,318,Sugar maple,22,,3,UGS
+316,3,WS3,318,Sugar maple,22,2,1,Sawtimber
+316,3,WS3,97,Red spruce,22,5,1,Sawtimber
+316,3,WS3,371,Yellow birch,18,4,1,Sawtimber
+311,3,WS3,318,Sugar maple,20,3,1,Sawtimber
+311,3,WS3,318,Sugar maple,12,1,1,Sawtimber
+311,3,WS3,318,Sugar maple,12,1,1,Sawtimber
+311,3,WS3,318,Sugar maple,14,2,1,Sawtimber
+311,3,WS3,318,Sugar maple,18,1,1,Sawtimber
+311,3,WS3,318,Sugar maple,18,3,1,Sawtimber
+311,3,WS3,371,Yellow birch,20,,4,Cavity
+311,3,WS3,318,Sugar maple,16,4,1,Sawtimber
+311,3,WS3,318,Sugar maple,10,,2,AGS
+301,3,WS3,261,Hemlock,20,,4,Cavity
+301,3,WS3,541,White ash,34,4,1,Sawtimber
+301,3,WS3,531,American beech,12,,3,UGS
+301,3,WS3,531,American beech,6,,3,UGS
+301,3,WS3,531,American beech,22,,3,UGS
+301,3,WS3,318,Sugar maple,18,3,1,Sawtimber
+306,3,WS3,318,Sugar maple,24,2,1,Sawtimber
+306,3,WS3,371,Yellow birch,16,,3,UGS
+306,3,WS3,371,Yellow birch,18,2,1,Sawtimber
+306,3,WS3,318,Sugar maple,16,2,1,Sawtimber
+306,3,WS3,531,American beech,16,,3,UGS
+306,3,WS3,318,Sugar maple,20,,3,UGS
+306,3,WS3,318,Sugar maple,20,2,1,Sawtimber
+302,3,WS3,541,White ash,20,4,1,Sawtimber
+302,3,WS3,371,Yellow birch,20,,4,Cavity
+302,3,WS3,318,Sugar maple,28,3,1,Sawtimber
+302,3,WS3,318,Sugar maple,8,,2,AGS
+307,3,WS3,531,American beech,12,,3,UGS
+307,3,WS3,531,American beech,12,,3,UGS
+307,3,WS3,318,Sugar maple,18,3,1,Sawtimber
+307,3,WS3,531,American beech,10,,3,UGS
+307,3,WS3,531,American beech,8,,3,UGS
+307,3,WS3,318,Sugar maple,10,,2,AGS
+307,3,WS3,318,Sugar maple,10,,2,AGS
+307,3,WS3,318,Sugar maple,10,,2,AGS
+312,3,WS3,371,Yellow birch,22,2,1,Sawtimber
+312,3,WS3,318,Sugar maple,22,2,1,Sawtimber
+312,3,WS3,371,Yellow birch,16,2,1,Sawtimber
+312,3,WS3,531,American beech,8,,3,UGS
+312,3,WS3,531,American beech,10,,3,UGS
+312,3,WS3,531,American beech,6,,3,UGS
+312,3,WS3,531,American beech,6,,3,UGS
+317,3,WS3,371,Yellow birch,10,,2,AGS
+317,3,WS3,318,Sugar maple,18,4,1,Sawtimber
+317,3,WS3,318,Sugar maple,16,1,1,Sawtimber
+317,3,WS3,318,Sugar maple,14,1,1,Sawtimber
+317,3,WS3,318,Sugar maple,14,1,1,Sawtimber
+317,3,WS3,318,Sugar maple,12,,3,UGS
+317,3,WS3,318,Sugar maple,12,,3,UGS
+317,3,WS3,318,Sugar maple,14,,3,UGS
+317,3,WS3,318,Sugar maple,14,,3,UGS
+317,3,WS3,318,Sugar maple,12,1,1,Sawtimber
+323,3,WS3,318,Sugar maple,14,1,1,Sawtimber
+323,3,WS3,318,Sugar maple,14,1,1,Sawtimber
+323,3,WS3,318,Sugar maple,16,,3,UGS
+323,3,WS3,318,Sugar maple,16,,3,UGS
+323,3,WS3,318,Sugar maple,18,2,1,Sawtimber
+323,3,WS3,318,Sugar maple,20,,3,UGS
+323,3,WS3,318,Sugar maple,14,,3,UGS
+323,3,WS3,318,Sugar maple,14,,3,UGS
+329,3,WS3,318,Sugar maple,16,,3,UGS
+329,3,WS3,318,Sugar maple,26,,3,UGS
+329,3,WS3,531,American beech,14,,3,UGS
+329,3,WS3,531,American beech,14,,3,UGS
+328,3,WS3,318,Sugar maple,14,1,1,Sawtimber
+328,3,WS3,371,Yellow birch,28,,4,Cavity
+328,3,WS3,318,Sugar maple,20,,3,UGS
+328,3,WS3,531,American beech,10,,3,UGS
+328,3,WS3,371,Yellow birch,20,,3,UGS
+328,3,WS3,371,Yellow birch,16,1,1,Sawtimber
+327,3,WS3,371,Yellow birch,16,,3,UGS
+327,3,WS3,531,American beech,8,,3,UGS
+333,3,WS3,371,Yellow birch,16,,3,UGS
+333,3,WS3,531,American beech,10,,3,UGS
+333,3,WS3,531,American beech,8,,3,UGS
+333,3,WS3,531,American beech,8,,3,UGS
+333,3,WS3,531,American beech,6,,3,UGS
+338,3,WS3,531,American beech,8,,3,UGS
+338,3,WS3,371,Yellow birch,12,,3,UGS
+338,3,WS3,97,Red spruce,12,4,1,Sawtimber
+339,3,WS3,371,Yellow birch,18,,3,UGS
+339,3,WS3,318,Sugar maple,14,,3,UGS
+339,3,WS3,371,Yellow birch,20,,3,UGS
+339,3,WS3,531,American beech,12,,3,UGS
+339,3,WS3,531,American beech,10,,3,UGS
+340,3,WS3,531,American beech,6,,3,UGS
+340,3,WS3,531,American beech,6,,3,UGS
+340,3,WS3,531,American beech,12,,3,UGS
+340,3,WS3,318,Sugar maple,10,,3,UGS
+340,3,WS3,531,American beech,18,1,1,Sawtimber
+340,3,WS3,371,Yellow birch,24,,4,Cavity
+340,3,WS3,318,Sugar maple,16,,4,Cavity
+337,3,WS3,12,Balsam fir,10,1,1,Sawtimber
+337,3,WS3,12,Balsam fir,12,2,1,Sawtimber
+337,3,WS3,12,Balsam fir,14,3,1,Sawtimber
+337,3,WS3,97,Red spruce,18,4,1,Sawtimber
+337,3,WS3,97,Red spruce,6,,2,AGS
+337,3,WS3,97,Red spruce,10,2,1,Sawtimber
+337,3,WS3,371,Yellow birch,18,,3,UGS
+335,3,WS3,531,American beech,10,,3,UGS
+335,3,WS3,318,Sugar maple,14,1,1,Sawtimber
+335,3,WS3,318,Sugar maple,18,2,1,Sawtimber
+335,3,WS3,318,Sugar maple,18,2,1,Sawtimber
+335,3,WS3,531,American beech,12,,3,UGS
+335,3,WS3,531,American beech,22,,4,Cavity
+334,3,WS3,531,American beech,8,,3,UGS
+334,3,WS3,531,American beech,8,,3,UGS
+334,3,WS3,531,American beech,12,,3,UGS
+334,3,WS3,316,Red maple,14,1,1,Sawtimber
+324,3,WS3,318,Sugar maple,14,,3,UGS
+324,3,WS3,318,Sugar maple,14,,3,UGS
+324,3,WS3,318,Sugar maple,14,1,1,Sawtimber
+324,3,WS3,318,Sugar maple,12,,3,UGS
+324,3,WS3,371,Yellow birch,20,2,1,Sawtimber
+324,3,WS3,371,Yellow birch,12,1,1,Sawtimber
+318,3,WS3,531,American beech,8,,2,AGS
+318,3,WS3,371,Yellow birch,10,,2,AGS
+318,3,WS3,531,American beech,12,,3,UGS
+318,3,WS3,371,Yellow birch,26,,4,Cavity
+318,3,WS3,316,Red maple,24,3,1,Sawtimber
+305,3,WS3,316,Red maple,20,2,1,Sawtimber
+305,3,WS3,371,Yellow birch,12,,3,UGS
+305,3,WS3,531,American beech,8,,3,UGS
+305,3,WS3,318,Sugar maple,8,,2,AGS
+310,3,WS3,316,Red maple,18,2,1,Sawtimber
+310,3,WS3,316,Red maple,10,,2,AGS
+310,3,WS3,316,Red maple,12,,3,UGS
+310,3,WS3,371,Yellow birch,8,,3,UGS
+310,3,WS3,371,Yellow birch,8,,3,UGS
+310,3,WS3,371,Yellow birch,18,,4,Cavity
+310,3,WS3,371,Yellow birch,12,1,1,Sawtimber
+310,3,WS3,531,American beech,12,,3,UGS
+314,3,WS3,371,Yellow birch,28,,4,Cavity
+314,3,WS3,371,Yellow birch,18,2,1,Sawtimber
+314,3,WS3,371,Yellow birch,18,2,1,Sawtimber
+314,3,WS3,316,Red maple,22,3,1,Sawtimber
+314,3,WS3,531,American beech,8,,3,UGS
+315,3,WS3,371,Yellow birch,8,,3,UGS
+315,3,WS3,97,Red spruce,14,5,1,Sawtimber
+315,3,WS3,12,Balsam fir,8,1,1,Sawtimber
+315,3,WS3,12,Balsam fir,8,1,1,Sawtimber
+315,3,WS3,12,Balsam fir,8,1,1,Sawtimber
+315,3,WS3,12,Balsam fir,6,,2,AGS
+315,3,WS3,12,Balsam fir,12,2,1,Sawtimber
+315,3,WS3,12,Balsam fir,12,2,1,Sawtimber
+320,3,WS3,12,Balsam fir,6,,2,AGS
+320,3,WS3,12,Balsam fir,6,,2,AGS
+320,3,WS3,12,Balsam fir,6,,2,AGS
+320,3,WS3,12,Balsam fir,6,,2,AGS
+320,3,WS3,12,Balsam fir,8,1,1,Sawtimber
+320,3,WS3,12,Balsam fir,8,1,1,Sawtimber
+320,3,WS3,12,Balsam fir,10,3,1,Sawtimber
+320,3,WS3,12,Balsam fir,10,3,1,Sawtimber
+320,3,WS3,97,Red spruce,10,3,1,Sawtimber
+326,3,WS3,97,Red spruce,10,3,1,Sawtimber
+326,3,WS3,97,Red spruce,10,3,1,Sawtimber
+326,3,WS3,97,Red spruce,14,5,1,Sawtimber
+326,3,WS3,12,Balsam fir,6,,2,AGS
+326,3,WS3,12,Balsam fir,6,,2,AGS
+326,3,WS3,12,Balsam fir,6,,2,AGS
+336,3,WS3,371,Yellow birch,8,,2,AGS
+336,3,WS3,371,Yellow birch,10,,2,AGS
+336,3,WS3,371,Yellow birch,10,,3,UGS
+336,3,WS3,371,Yellow birch,18,1,1,Sawtimber
+336,3,WS3,531,American beech,14,,4,Cavity
+319,3,WS3,531,American beech,10,,3,UGS
+319,3,WS3,531,American beech,10,,3,UGS
+319,3,WS3,531,American beech,12,,3,UGS
+319,3,WS3,316,Red maple,8,,2,AGS
+319,3,WS3,371,Yellow birch,28,,4,Cavity
+319,3,WS3,371,Yellow birch,14,,3,UGS
+319,3,WS3,371,Yellow birch,14,2,1,Sawtimber
+319,3,WS3,371,Yellow birch,14,2,1,Sawtimber
+319,3,WS3,371,Yellow birch,18,3,1,Sawtimber
+319,3,WS3,371,Yellow birch,18,3,1,Sawtimber
+325,3,WS3,531,American beech,6,,3,UGS
+325,3,WS3,371,Yellow birch,12,,3,UGS
+325,3,WS3,371,Yellow birch,14,2,1,Sawtimber
+325,3,WS3,371,Yellow birch,14,2,1,Sawtimber
+325,3,WS3,371,Yellow birch,14,2,1,Sawtimber
+332,3,WS3,531,American beech,8,,3,UGS
+332,3,WS3,12,Balsam fir,14,1,1,Sawtimber
+332,3,WS3,12,Balsam fir,12,2,1,Sawtimber
+332,3,WS3,97,Red spruce,8,1,1,Sawtimber
+332,3,WS3,97,Red spruce,8,1,1,Sawtimber
+332,3,WS3,97,Red spruce,6,,2,AGS
+332,3,WS3,316,Red maple,16,,3,UGS
+331,3,WS3,531,American beech,10,,3,UGS
+331,3,WS3,97,Red spruce,16,5,1,Sawtimber
+331,3,WS3,371,Yellow birch,8,,2,AGS
+331,3,WS3,316,Red maple,18,3,1,Sawtimber
+331,3,WS3,316,Red maple,14,,3,UGS
+331,3,WS3,316,Red maple,16,,3,UGS
+330,3,WS3,318,Sugar maple,10,,3,UGS
+330,3,WS3,318,Sugar maple,12,1,1,Sawtimber
+330,3,WS3,318,Sugar maple,12,1,1,Sawtimber
+330,3,WS3,318,Sugar maple,16,2,1,Sawtimber
+330,3,WS3,318,Sugar maple,16,2,1,Sawtimber
+330,3,WS3,318,Sugar maple,18,2,1,Sawtimber
+330,3,WS3,318,Sugar maple,20,3,1,Sawtimber
+330,3,WS3,531,American beech,8,,3,UGS
+303,3,WS3,371,Yellow birch,20,3,1,Sawtimber
+303,3,WS3,318,Sugar maple,16,3,1,Sawtimber
+303,3,WS3,318,Sugar maple,18,4,1,Sawtimber
+303,3,WS3,318,Sugar maple,14,,3,UGS
+303,3,WS3,318,Sugar maple,20,,3,UGS
+303,3,WS3,318,Sugar maple,20,3,1,Sawtimber
+303,3,WS3,541,White ash,28,,4,Cavity
+303,3,WS3,371,Yellow birch,22,,3,UGS
+303,3,WS3,531,American beech,8,,3,UGS
+303,3,WS3,531,American beech,12,,3,UGS
+304,3,WS3,318,Sugar maple,16,3,1,Sawtimber
+304,3,WS3,318,Sugar maple,20,2,1,Sawtimber
+304,3,WS3,371,Yellow birch,26,,3,UGS
+304,3,WS3,318,Sugar maple,12,,3,UGS
+304,3,WS3,371,Yellow birch,16,2,1,Sawtimber
+304,3,WS3,371,Yellow birch,6,,3,UGS
+309,3,WS3,371,Yellow birch,20,,3,UGS
+309,3,WS3,531,American beech,14,,3,UGS
+309,3,WS3,318,Sugar maple,12,,3,UGS
+313,3,WS3,531,American beech,20,1,1,Sawtimber
+313,3,WS3,318,Sugar maple,28,,3,UGS
+313,3,WS3,531,American beech,8,,3,UGS
+313,3,WS3,531,American beech,6,,3,UGS
+313,3,WS3,531,American beech,20,,3,UGS
+308,3,WS3,531,American beech,10,,2,AGS
+308,3,WS3,531,American beech,16,,3,UGS
+308,3,WS3,531,American beech,16,,3,UGS
+308,3,WS3,316,Red maple,20,,3,UGS
+308,3,WS3,371,Yellow birch,16,2,1,Sawtimber
+308,3,WS3,531,American beech,12,,3,UGS
+308,3,WS3,371,Yellow birch,12,1,1,Sawtimber

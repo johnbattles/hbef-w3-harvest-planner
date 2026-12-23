@@ -1,0 +1,162 @@
+---
+title: "Harvest plan: `r tools::file_path_sans_ext(basename(params$design))`"
+output:
+  html_document:
+    toc: true
+params:
+  design: "designs/john_test.csv"   # the design to run (path from the repository folder)
+  n_boot: 1000                        # bootstrap resamples for the 90% intervals
+  seed: 1                             # random seed, so intervals repeat exactly
+---
+
+<!--
+INPUTS: set them in the params block above, or run from R:
+  source("R/planner.R"); run_design("designs/my_design.csv")
+The design file is the only input you normally change. See designs/README.md.
+-->
+
+## Inputs
+
+| Input | Value | What it is |
+|---|---|---|
+| `design` | `r basename(params$design)` | the design file: rules for how much basal area to remove from each unit |
+| `n_boot` | `r params$n_boot` | bootstrap resamples behind the 90% intervals |
+| `seed` | `r params$seed` | random seed, so the intervals repeat exactly |
+
+The design is applied to the cruise stand tables; removal comes from operable ground only, sawtimber first. Methods
+are in the README.
+
+```{r setup, include = FALSE}
+knitr::opts_chunk$set(echo = FALSE, message = FALSE, warning = FALSE)
+library(ggplot2)
+
+# Paths: this file runs in analysis/, so the repository is one folder up
+repo <- normalizePath("..")
+source(file.path(repo, "R", "planner.R"))
+
+design_file <- params$design
+if (!file.exists(design_file)) design_file <- file.path(repo, design_file)
+if (!file.exists(design_file)) stop("Design file not found: ", params$design)
+design_file <- normalizePath(design_file)
+design_name <- tools::file_path_sans_ext(basename(design_file))
+
+out <- file.path(repo, "outputs", design_name)
+dir.create(out, recursive = TRUE, showWarnings = FALSE)
+
+# Run the plan
+inp <- read_inputs(repo)
+run <- run_plan(design_file, inp, n_boot = params$n_boot, seed = params$seed)
+
+# Formatting helpers
+dollars <- function(x) paste0("$", format(round(x), big.mark = ","))
+round_all <- function(d, k = 2) mutate(d, across(where(is.numeric), \(x) round(x, k)))
+```
+
+## 1. The design
+
+```{r design}
+rules <- read_design_csv(design_file)
+if (is_design(rules)) {
+  knitr::kable(rules, caption = "Rules, read top to bottom; a later line overrides an earlier one.")
+} else {
+  cat("This file lists one removal percent per unit.")
+}
+```
+
+## 2. Summary
+
+```{r summary}
+s <- summarise_plan(run)
+write.csv(s, file.path(out, "plan_summary.csv"), row.names = FALSE)
+
+label <- c(ba_removed_pct = "Basal area removed (% of all basal area)",
+           ba_removed_m2  = "Basal area removed (m²)",
+           sawlog_mbf     = "Sawlog volume removed (MBF, Int. 1/4-inch, gross)",
+           stumpage_usd   = "Stumpage value (Summer 2026 prices)")
+show <- function(measure, x) switch(measure,
+  ba_removed_pct = sprintf("%.1f%%", x), ba_removed_m2 = sprintf("%.0f", x),
+  sawlog_mbf = sprintf("%.0f", x), stumpage_usd = dollars(x))
+
+summary_table <- data.frame(
+  Area           = s$area,
+  Measure        = label[s$measure],
+  Estimate       = mapply(show, s$measure, s$estimate),
+  `90% interval` = paste(mapply(show, s$measure, s$lower_90), "to", mapply(show, s$measure, s$upper_90)),
+  check.names = FALSE, row.names = NULL)
+knitr::kable(summary_table)
+```
+
+W3 watershed = its 14 subwatersheds, the main-stem corridor and its inoperable ground (37.22 ha). Harvest unit =
+all 64.67 ha.
+
+## 3. Units that cannot reach their target
+
+```{r shortfalls}
+u <- by_unit(run)
+write.csv(round_all(u), file.path(out, "plan_by_unit.csv"), row.names = FALSE)
+
+short <- u |> filter(shortfall_m2 > 0.05)
+if (nrow(short) > 0) {
+  knitr::kable(short |> transmute(Unit = unit_id,
+                                  `Asked (%)` = removal_pct,
+                                  `Reached (%)` = round(achieved_pct, 1),
+                                  `Most possible (%)` = round(max_possible_pct, 1)))
+} else {
+  cat("Every unit reaches its target.")
+}
+```
+
+The most possible is what operable ground holds, excluding cavity trees.
+
+## 4. By species
+
+```{r species}
+sp <- by_species(run)
+write.csv(sp, file.path(out, "plan_by_species.csv"), row.names = FALSE)
+
+knitr::kable(sp |> transmute(Species = species,
+                             `Basal area removed (m²)` = round(ba_removed_m2, 1),
+                             `Sawlog MBF` = round(sawlog_mbf, 1),
+                             `$/MBF` = usd_per_mbf,
+                             `Stumpage` = dollars(stumpage_usd)))
+```
+
+## 5. By unit
+
+```{r units}
+knitr::kable(u |> filter(unit_type != "inoperable") |>
+  transmute(Unit = unit_id, Type = unit_type, Role = role,
+            Acres = round(area_ac, 1),
+            `Asked (%)` = removal_pct,
+            `Reached (%)` = round(achieved_pct, 1),
+            `Sawtimber share of cut (%)` = round(sawtimber_share_pct),
+            MBF = round(sawlog_mbf, 1),
+            Value = dollars(stumpage_usd)))
+```
+
+## 6. Map
+
+```{r map, fig.width = 8, fig.height = 10}
+units_map <- inp$shapes |> left_join(u |> select(unit_id, achieved_pct), by = "unit_id")
+units_map$achieved_pct[units_map$unit_type == "inoperable"] <- NA
+subwatersheds <- units_map |> filter(unit_type == "subwatershed")
+
+p <- ggplot(units_map) +
+  geom_sf(aes(fill = achieved_pct), color = "grey30", linewidth = 0.2) +
+  geom_sf(data = subwatersheds, fill = NA, color = "black", linewidth = 0.5) +
+  geom_sf_text(data = st_point_on_surface(subwatersheds), aes(label = unit_id), size = 3) +
+  scale_fill_gradient(low = "#f7fcf5", high = "#00441b", limits = c(0, 100), na.value = "#d9d9d9",
+                      name = "Basal area\nremoved (%)") +
+  coord_sf(datum = NA) +
+  labs(x = NULL, y = NULL, title = paste("Basal area removed by unit:", design_name)) +
+  theme_void(base_size = 11)
+p
+ggsave(file.path(out, "plan_removal_map.png"), p, width = 8, height = 10, dpi = 300, bg = "white")
+```
+
+Gray = inoperable ground (never cut).
+
+---
+
+Files written to `outputs/`r design_name`/`: `plan_summary.csv`, `plan_by_species.csv`, `plan_by_unit.csv`,
+`plan_removal_map.png`. Cruise: `r nrow(inp$points)` points in `r length(unique(inp$points$class))` classes.
